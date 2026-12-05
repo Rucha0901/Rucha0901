@@ -1,6 +1,7 @@
 <h1 align="center">Hey <img src="https://raw.githubusercontent.com/SP-XD/SP-XD/refs/heads/main/images/Developer.gif" height="30px" width="30px"> I'm Rucha_Salpure</h1>
 
-assets/coding-room.png
+<img width="500" height="280" alt="image" src="https://github.com/user-attachments/assets/0cb5b12c-d9fc-48e8-af59-cc7727d38602" />
+
 
 ## 📌 About Me
 - 💡 <em>✏️ A sentence about you and what you do.</em>
