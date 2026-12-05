@@ -17,61 +17,38 @@
 ## 📌 About Me
 - 💡 <em>✏️ A sentence about you and what you do.</em>
 
-## 📊 GitHub Stats & Trophies
-<p align="center">
-  <a href="https://www.gitskins.com/github-profile-readme-generator?utm_source=github_readme&amp;utm_medium=readme&amp;utm_campaign=header_image&amp;utm_content=rucha0901"><img src="https://www.gitskins.com/api/section/stats?username=rucha0901&theme=github-dark&mode=dark" alt="rucha0901's GitHub Stats" width="49%" /></a>
-  <img src="https://streak-stats.demolab.com/?user=rucha0901&theme=nightowl&hide_border=true&cache_seconds=86400" alt="rucha0901's GitHub Streak" width="49%" />
-</p>
-
-<p align="center">
-  <img src="https://www.gitskins.com/api/section/stack?username=rucha0901&theme=github-dark&mode=dark" alt="Top Languages" />
-</p>
-<p align="center">
-  <img src="https://www.gitskins.com/api/section/stats?username=rucha0901&theme=github-dark&mode=dark" alt="Rucha_Salpure's GitHub Trophies" />
-</p>
-<p align="center">
-  <img height="280em" src="https://www.gitskins.com/api/section/heatmap?username=rucha0901&theme=github-dark&mode=dark" alt="rucha0901's Activity Graph" />
-</p>
-
-![Rucha0901’s 3D GitHub contribution calendar](./profile-3d-contrib/profile-season.svg)
 <h2 align="center">🛠️ Languages & Tools</h2>
 
 <table align="center">
   <tr>
-    <td width="33%" align="center">
+    <td align="center" width="33%">
       <h2>Programming Languages</h2>
       <img src="https://skillicons.dev/icons?i=js,ts,py,java,cpp,php" />
     </td>
-
-    <td width="33%" align="center">
+    <td align="center" width="33%">
       <h2>Frontend</h2>
       <img src="https://skillicons.dev/icons?i=react,nextjs,html,css,tailwind,bootstrap" />
     </td>
-
-    <td width="33%" align="center">
+    <td align="center" width="33%">
       <h2>Backend</h2>
       <img src="https://skillicons.dev/icons?i=nodejs,express,go" />
     </td>
   </tr>
-
   <tr>
-    <td width="33%" align="center">
+    <td align="center" width="33%">
       <h2>Database</h2>
       <img src="https://skillicons.dev/icons?i=mysql,postgres,mongodb,redis,sqlite" />
     </td>
-
-    <td width="33%" align="center">
+    <td align="center" width="33%">
       <h2>DevOps & Cloud</h2>
       <img src="https://skillicons.dev/icons?i=docker,kubernetes,aws,gcp,azure,jenkins" />
     </td>
-
-    <td width="33%" align="center">
+    <td align="center" width="33%">
       <h2>Tools</h2>
       <img src="https://skillicons.dev/icons?i=git,vscode,figma,postman,webpack,vite" />
     </td>
   </tr>
 </table>
-
 
 <div align="center">
 <table align="center" width="600">
