@@ -15,7 +15,7 @@
 </div>
 
 ## 📌 About Me
-- 💡 <em>✏️ A sentence about you and what you do.</em>
+- in progress...............
 
 <h2 align="center">🛠️ Languages & Tools</h2>
 
