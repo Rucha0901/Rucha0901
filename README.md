@@ -74,17 +74,23 @@
 
 
 <div align="center">
-<table>
+<table align="center" width="600">
 <tr>
-<td width="50%" align="left">
-<h1>🔗 Connect<br>with Me</h1>
+<td width="50%" align="center" valign="middle">
+<h1 align="center">🔗<br>Connect<br>with Me</h1>
 </td>
-<td width="50%" align="left">
-<a href="https://www.linkedin.com/in/rucha-salpure-b9aa48369/" target="_blank">LinkedIn</a>
-<br><br>
-<a href="https://leetcode.com/u/rucha_salpure/" target="_blank">LeetCode</a>
-<br><br>
-<a href="mailto:salpurerucha@gmail.com">Email</a>
+<td width="50%" align="center" valign="middle">
+<p>
+<a href="https://www.linkedin.com/in/rucha-salpure-b9aa48369/"><strong>LinkedIn</strong></a>
+</p>
+<br>
+<p>
+<a href="https://leetcode.com/u/rucha_salpure/"><strong>LeetCode</strong></a>
+</p>
+<br>
+<p>
+<a href="mailto:salpurerucha@gmail.com"><strong>Email</strong></a>
+</p>
 </td>
 </tr>
 </table>
