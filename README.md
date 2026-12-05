@@ -1,9 +1,15 @@
-<h1 align="center">Hey <img src="https://raw.githubusercontent.com/SP-XD/SP-XD/refs/heads/main/images/Developer.gif" height="30px" width="30px"> I'm Rucha_Salpure</h1>
-
-<img width="500" height="280" alt="image" src="https://github.com/user-attachments/assets/0cb5b12c-d9fc-48e8-af59-cc7727d38602" />
-<img width="500" height="280" alt="image" src="https://github.com/user-attachments/assets/b489623c-3074-4cea-a260-c7faca97819a" />
-
-
+<table>
+  <tr>
+    <td width="50%">
+      <img width="500" height="280" src="https://github.com/user-attachments/assets/0cb5b12c-d9fc-48e8-af59-cc7727d38602" />
+    </td>
+    <td width="50%">
+      <h1>Hey 👋 I'm Rucha Salpure</h1>
+      <h3>Full Stack Developer | Open Source Contributor</h3>
+      <p>Passionate about building projects, learning new technologies, and contributing to open source.</p>
+    </td>
+  </tr>
+</table>
 
 ## 📌 About Me
 - 💡 <em>✏️ A sentence about you and what you do.</em>
