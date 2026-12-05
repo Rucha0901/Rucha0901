@@ -4,9 +4,9 @@
       <img width="500" height="280" src="https://github.com/user-attachments/assets/0cb5b12c-d9fc-48e8-af59-cc7727d38602" />
     </td>
     <td width="50%">
-      <h1>Hey 👋 I'm Rucha Salpure</h1>
-      <h3>Full Stack Developer | Open Source Contributor</h3>
-      <p>Passionate about building projects, learning new technologies, and contributing to open source.</p>
+      <h1>HeyI'm Rucha </h1>
+      <h3>Curiosity-driven , Code-powered</h3>
+      
     </td>
   </tr>
 </table>
