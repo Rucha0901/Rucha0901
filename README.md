@@ -1,6 +1,8 @@
 <h1 align="center">Hey <img src="https://raw.githubusercontent.com/SP-XD/SP-XD/refs/heads/main/images/Developer.gif" height="30px" width="30px"> I'm Rucha_Salpure</h1>
 
 <img width="500" height="280" alt="image" src="https://github.com/user-attachments/assets/0cb5b12c-d9fc-48e8-af59-cc7727d38602" />
+<img width="500" height="280" alt="image" src="https://github.com/user-attachments/assets/b489623c-3074-4cea-a260-c7faca97819a" />
+
 
 
 ## 📌 About Me
