@@ -1,7 +1,6 @@
 <h1 align="center">Hey <img src="https://raw.githubusercontent.com/SP-XD/SP-XD/refs/heads/main/images/Developer.gif" height="30px" width="30px"> I'm Rucha_Salpure</h1>
 
-<img width="1672" height="941" alt="image" src="https://github.com/user-attachments/assets/10cbb240-9bee-4d90-915a-6f6dccc8f914" />
-
+<p align="center"><img src="./assets/coding-room.png" alt="Illustration of a girl at her computer in a cozy study" width="500" /></p>
 
 ## 📌 About Me
 - 💡 <em>✏️ A sentence about you and what you do.</em>
@@ -21,6 +20,8 @@
 <p align="center">
   <img height="280em" src="https://www.gitskins.com/api/section/heatmap?username=rucha0901&theme=github-dark&mode=dark" alt="rucha0901's Activity Graph" />
 </p>
+
+![Rucha0901’s 3D GitHub contribution calendar](./profile-3d-contrib/profile-season.svg)
 
 ## 🛠️ Languages & Tools
 
