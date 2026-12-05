@@ -34,37 +34,42 @@
 </p>
 
 ![Rucha0901’s 3D GitHub contribution calendar](./profile-3d-contrib/profile-season.svg)
-🛠️ Languages & Tools
+<h2 align="center">🛠️ Languages & Tools</h2>
 
-<table>
-<tr>
-<td width="33%" align="center">
-<h2><strong>Programming Languages</strong></h2>
-<img src="https://skillicons.dev/icons?i=js,ts,py,java,cpp,php" />
-</td>
-<td width="33%" align="center">
-<h2><strong>Frontend</strong></h2>
-<img src="https://skillicons.dev/icons?i=react,nextjs,html,css,tailwind,bootstrap" />
-</td>
-<td width="33%" align="center">
-<h2><strong>Backend</strong></h2>
-<img src="https://skillicons.dev/icons?i=nodejs,express,go" />
-</td>
-</tr>
-<tr>
-<td width="33%" align="center">
-<h2><strong>Database</strong></h2>
-<img src="https://skillicons.dev/icons?i=mysql,postgres,mongodb,redis,sqlite" />
-</td>
-<td width="33%" align="center">
-<h2><strong>DevOps & Cloud</strong></h2>
-<img src="https://skillicons.dev/icons?i=docker,kubernetes,aws,gcp,azure,jenkins" />
-</td>
-<td width="33%" align="center">
-<h2><strong>Tools</strong></h2>
-<img src="https://skillicons.dev/icons?i=git,vscode,figma,postman,webpack,vite" />
-</td>
-</tr>
+<table align="center">
+  <tr>
+    <td width="33%" align="center">
+      <h2>Programming Languages</h2>
+      <img src="https://skillicons.dev/icons?i=js,ts,py,java,cpp,php" />
+    </td>
+
+    <td width="33%" align="center">
+      <h2>Frontend</h2>
+      <img src="https://skillicons.dev/icons?i=react,nextjs,html,css,tailwind,bootstrap" />
+    </td>
+
+    <td width="33%" align="center">
+      <h2>Backend</h2>
+      <img src="https://skillicons.dev/icons?i=nodejs,express,go" />
+    </td>
+  </tr>
+
+  <tr>
+    <td width="33%" align="center">
+      <h2>Database</h2>
+      <img src="https://skillicons.dev/icons?i=mysql,postgres,mongodb,redis,sqlite" />
+    </td>
+
+    <td width="33%" align="center">
+      <h2>DevOps & Cloud</h2>
+      <img src="https://skillicons.dev/icons?i=docker,kubernetes,aws,gcp,azure,jenkins" />
+    </td>
+
+    <td width="33%" align="center">
+      <h2>Tools</h2>
+      <img src="https://skillicons.dev/icons?i=git,vscode,figma,postman,webpack,vite" />
+    </td>
+  </tr>
 </table>
 
 
