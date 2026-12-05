@@ -5,11 +5,11 @@
     </td>
     <td width="50%">
       <h1> I'm Rucha </h1>
-      <h3>A curious mind</h3>
-      <h3>Engineer in progress</h3>
-      <h3>Developer by passion</h3>
+      <h4>A curious mind</h4>
+      <h4>Engineer in progress</h4>
+      <h4>Developer by passion</h4>
       
-    </td>
+ 
   </tr>
 </table>
 ## 📌 About Me
