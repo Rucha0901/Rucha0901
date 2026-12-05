@@ -2,6 +2,7 @@
 
 <p align="center"><img src="./assets/coding-room.png" alt="Illustration of a girl at her computer in a cozy study" width="500" /></p>
 
+
 ## 📌 About Me
 - 💡 <em>✏️ A sentence about you and what you do.</em>
 
