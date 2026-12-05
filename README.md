@@ -1,6 +1,7 @@
 <h1 align="center">Hey <img src="https://raw.githubusercontent.com/SP-XD/SP-XD/refs/heads/main/images/Developer.gif" height="30px" width="30px"> I'm Rucha_Salpure</h1>
 
 <img src="./assets/coding-girl.gif" alt="Animated pixel art of a girl coding at a retro computer" width="100%" />
+<img src="./assets/coding-girl.gif" alt="Animated pixel art of a girl coding at a retro computer" width="100%" />
 
 ## 📌 About Me
 - 💡 <em>✏️ A sentence about you and what you do.</em>
