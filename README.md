@@ -56,7 +56,7 @@
 <table width="100%">
   <tr>
     <td width="50%" align="left">
-      <h2>🔗 Connect with Me</h2>
+      <h2>🔗 Connect    with Me</h2>
     </td>
     <td width="50%" align="left">
       <a href="https://www.linkedin.com/in/rucha-salpure-b9aa48369/" target="_blank">LinkedIn</a>
