@@ -1,17 +1,19 @@
-<table>
+<div align="center">
+<table align="center">
   <tr>
-    <td width="50%">
+    <td width="50%" align="center">
       <img width="500" height="280" src="https://github.com/user-attachments/assets/0cb5b12c-d9fc-48e8-af59-cc7727d38602" />
     </td>
-    <td width="50%">
-      <h1> Hello I'm Rucha </h1>
-      <h4>A curious mind</h4>
-      <h4>Engineer in progress</h4>
-      <h4>Developer by passion</h4>
-      
- 
+    <td width="50%" align="left">
+      <h1>Hello I'm Rucha</h1>
+      <p><b>A curious mind</b></p>
+      <p><b>Engineer in progress</b></p>
+      <p><b>Developer by passion</b></p>
+    </td>
   </tr>
 </table>
+</div>
+
 ## 📌 About Me
 - 💡 <em>✏️ A sentence about you and what you do.</em>
 
@@ -66,17 +68,19 @@
 </table>
 
 
-<table width="100%">
-  <tr>
-    <td width="50%" align="left">
-      <h2>🔗 Connect    with Me</h2>
-    </td>
-    <td width="50%" align="left">
-      <a href="https://www.linkedin.com/in/rucha-salpure-b9aa48369/" target="_blank">LinkedIn</a>
-      <br><br>
-      <a href="https://leetcode.com/u/rucha_salpure/" target="_blank">LeetCode</a>
-      <br><br>
-      <a href="mailto:salpurerucha@gmail.com">Email</a>
-    </td>
-  </tr>
+<div align="center">
+<table>
+<tr>
+<td width="50%" align="left">
+<h1>🔗 Connect<br>with Me</h1>
+</td>
+<td width="50%" align="left">
+<a href="https://www.linkedin.com/in/rucha-salpure-b9aa48369/" target="_blank">LinkedIn</a>
+<br><br>
+<a href="https://leetcode.com/u/rucha_salpure/" target="_blank">LeetCode</a>
+<br><br>
+<a href="mailto:salpurerucha@gmail.com">Email</a>
+</td>
+</tr>
 </table>
+</div>
