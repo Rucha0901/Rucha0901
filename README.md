@@ -37,45 +37,34 @@
 <table>
 <tr>
 <td width="33%" align="center">
-
-Programming Languages
-
+<h2><strong>Programming Languages</strong></h2>
 <img src="https://skillicons.dev/icons?i=js,ts,py,java,cpp,php" />
 </td>
 <td width="33%" align="center">
-
-Frontend
-
+<h2><strong>Frontend</strong></h2>
 <img src="https://skillicons.dev/icons?i=react,nextjs,html,css,tailwind,bootstrap" />
 </td>
 <td width="33%" align="center">
-
-Backend
-
+<h2><strong>Backend</strong></h2>
 <img src="https://skillicons.dev/icons?i=nodejs,express,go" />
 </td>
 </tr>
 <tr>
 <td width="33%" align="center">
-
-Database
-
+<h2><strong>Database</strong></h2>
 <img src="https://skillicons.dev/icons?i=mysql,postgres,mongodb,redis,sqlite" />
 </td>
 <td width="33%" align="center">
-
-DevOps & Cloud
-
+<h2><strong>DevOps & Cloud</strong></h2>
 <img src="https://skillicons.dev/icons?i=docker,kubernetes,aws,gcp,azure,jenkins" />
 </td>
 <td width="33%" align="center">
-
-Tools
-
+<h2><strong>Tools</strong></h2>
 <img src="https://skillicons.dev/icons?i=git,vscode,figma,postman,webpack,vite" />
 </td>
 </tr>
 </table>
+
 
 <table width="100%">
   <tr>
