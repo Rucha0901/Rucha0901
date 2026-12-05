@@ -4,7 +4,7 @@
       <img width="500" height="280" src="https://github.com/user-attachments/assets/0cb5b12c-d9fc-48e8-af59-cc7727d38602" />
     </td>
     <td width="50%">
-      <h1> I'm Rucha </h1>
+      <h1> Hello I'm Rucha </h1>
       <h4>A curious mind</h4>
       <h4>Engineer in progress</h4>
       <h4>Developer by passion</h4>
