@@ -1,12 +1,12 @@
 <table>
-  <tr>
+  
     <td width="50%">
       <img width="500" height="280" src="https://github.com/user-attachments/assets/0cb5b12c-d9fc-48e8-af59-cc7727d38602" />
     </td>
     <td width="50%">
-      <h1> Hey I'm Rucha </h1>
+      <h1> It's Rucha This Side</h1>
       <h3> Curiosity-driven , Code-powered</h3>
-  </tr>
+  
 </table>
 
 ## 📌 About Me
