@@ -5,7 +5,7 @@
 <td width="50%" align="center" valign="middle">
 <img width="500" height="280" src="https://github.com/user-attachments/assets/0cb5b12c-d9fc-48e8-af59-cc7727d38602" />
 </td>
-<td width="50%" align="left" valign="middle">
+<td width="50%"  align="left" valign="middle">
 <h1>Hey I'm Rucha 🌻</h1>
 <p><b>A curious mind</b></p>
 <p><b>Engineer in progress</b></p>
@@ -19,7 +19,7 @@
 
 <!-- ABOUT ME -->
 <div align="center">
-<table align="center" width="100%" cellpadding="14">
+<table align="center" width="100%" length="75%" cellpadding="14">
 <tr>
 <td>
 <h2> About Me 🌸</h2>
