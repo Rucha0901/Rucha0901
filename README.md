@@ -49,43 +49,55 @@
 </tr>
 </table>
 </div>
+<!-- Languages & Tools -->
 <table align="center" width="100%">
   <tr>
-    <td colspan="3" align="center">
+    <td align="center">
       <h2>🛠️ Languages & Tools</h2>
     </td>
   </tr>
+</table>
 
+<!-- First Row -->
+<table align="center" width="100%">
   <tr>
     <td align="center" width="33%">
       <h2>Programming Languages</h2>
       <img src="https://skillicons.dev/icons?i=js,ts,py,java,cpp,php" />
     </td>
+
     <td align="center" width="33%">
       <h2>Frontend</h2>
       <img src="https://skillicons.dev/icons?i=react,nextjs,html,css,tailwind,bootstrap" />
     </td>
+
     <td align="center" width="33%">
       <h2>Backend</h2>
       <img src="https://skillicons.dev/icons?i=nodejs,express,go" />
     </td>
   </tr>
+</table>
 
+<!-- Second Row -->
+<table align="center" width="100%">
   <tr>
     <td align="center" width="33%">
       <h2>Database</h2>
       <img src="https://skillicons.dev/icons?i=mysql,postgres,mongodb,redis,sqlite" />
     </td>
+
     <td align="center" width="33%">
       <h2>DevOps & Cloud</h2>
       <img src="https://skillicons.dev/icons?i=docker,kubernetes,aws,gcp,azure,jenkins" />
     </td>
+
     <td align="center" width="33%">
       <h2>Tools</h2>
       <img src="https://skillicons.dev/icons?i=git,vscode,figma,postman,webpack,vite" />
     </td>
   </tr>
 </table>
+
 <div align="center">
 <table align="center" width="600">
 <tr>
