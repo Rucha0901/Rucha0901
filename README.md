@@ -19,7 +19,7 @@
 
 <!-- ABOUT ME -->
 <div align="center">
-<table align="center" width="100%" cellpadding="12">
+<table align="center" width="100%" cellpadding="13">
 <tr>
 <td>
 <h2> About Me 🌸</h2>
