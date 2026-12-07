@@ -49,55 +49,15 @@
 </tr>
 </table>
 </div>
-<!-- Languages & Tools -->
-<table align="center" width="100%">
-  <tr>
-    <td align="center">
-      <h2>🛠️ Languages & Tools</h2>
-    </td>
-  </tr>
-</table>
 
-<!-- First Row -->
-<table align="center" width="100%">
-  <tr>
-    <td align="center" width="33%">
-      <h2>Programming Languages</h2>
-      <img src="https://skillicons.dev/icons?i=js,ts,py,java,cpp,php" />
-    </td>
 
-    <td align="center" width="33%">
-      <h2>Frontend</h2>
-      <img src="https://skillicons.dev/icons?i=react,nextjs,html,css,tailwind,bootstrap" />
-    </td>
+<h2 align="center">🛠️ Languages & Tools</h2>
 
-    <td align="center" width="33%">
-      <h2>Backend</h2>
-      <img src="https://skillicons.dev/icons?i=nodejs,express,go" />
-    </td>
-  </tr>
-</table>
-
-<!-- Second Row -->
-<table align="center" width="100%">
-  <tr>
-    <td align="center" width="33%">
-      <h2>Database</h2>
-      <img src="https://skillicons.dev/icons?i=mysql,postgres,mongodb,redis,sqlite" />
-    </td>
-
-    <td align="center" width="33%">
-      <h2>DevOps & Cloud</h2>
-      <img src="https://skillicons.dev/icons?i=docker,kubernetes,aws,gcp,azure,jenkins" />
-    </td>
-
-    <td align="center" width="33%">
-      <h2>Tools</h2>
-      <img src="https://skillicons.dev/icons?i=git,vscode,figma,postman,webpack,vite" />
-    </td>
-  </tr>
-</table>
-
+| **Programming Languages** | **Frontend** | **Backend** |
+|:---:|:---:|:---:|
+| <img src="https://skillicons.dev/icons?i=js,ts,py,java,cpp,php" /> | <img src="https://skillicons.dev/icons?i=react,nextjs,html,css,tailwind,bootstrap" /> | <img src="https://skillicons.dev/icons?i=nodejs,express,go" /> |
+| **Database** | **DevOps & Cloud** | **Tools** |
+| <img src="https://skillicons.dev/icons?i=mysql,postgres,mongodb,redis,sqlite" /> | <img src="https://skillicons.dev/icons?i=docker,kubernetes,aws,gcp,azure,jenkins" /> | <img src="https://skillicons.dev/icons?i=git,vscode,figma,postman,webpack,vite" /> |
 <div align="center">
 <table align="center" width="600">
 <tr>
