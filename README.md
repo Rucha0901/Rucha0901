@@ -91,20 +91,17 @@
 
 
 
-  
+
 <div align="center">
-<table width="850">
+<table width="850" border="0">
 <tr>
 <td width="40%" align="center" valign="middle">
 <h1>🔗 Connect with Me</h1>
 </td>
+
 <td width="60%" align="center" valign="middle">
 <a href="https://www.linkedin.com/in/rucha-salpure-b9aa48369/">
 <img src="https://skillicons.dev/icons?i=linkedin" width="45" />
-</a>
-&nbsp;&nbsp;&nbsp;
-<a href="https://leetcode.com/u/rucha_salpure/">
-<img src="https://cdn.jsdelivr.net/gh/simple-icons/simple-icons/icons/leetcode.svg" width="45" />
 </a>
 &nbsp;&nbsp;&nbsp;
 <a href="mailto:salpurerucha@gmail.com">
@@ -116,7 +113,5 @@
 </a>
 </td>
 </tr>
-</table>
-</div>
 </table>
 </div>
