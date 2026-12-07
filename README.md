@@ -91,27 +91,28 @@
 
 
 
-
 <div align="center">
-<table width="850" border="0">
+<table width="1000">
 <tr>
-<td width="40%" align="center" valign="middle">
-<h1>🔗 Connect with Me</h1>
+<td width="55%" align="center" valign="middle">
+<p><strong><big>🔗 Connect with Me</big></strong></p>
 </td>
 
-<td width="60%" align="center" valign="middle">
+<td width="45%" align="center" valign="middle">
 <a href="https://www.linkedin.com/in/rucha-salpure-b9aa48369/">
-<img src="https://skillicons.dev/icons?i=linkedin" width="45" />
+<img src="https://skillicons.dev/icons?i=linkedin" width="50" />
 </a>
-&nbsp;&nbsp;&nbsp;
+&nbsp;&nbsp;&nbsp;&nbsp;
 <a href="mailto:salpurerucha@gmail.com">
-<img src="https://skillicons.dev/icons?i=gmail" width="45" />
+<img src="https://skillicons.dev/icons?i=gmail" width="50" />
 </a>
-&nbsp;&nbsp;&nbsp;
+&nbsp;&nbsp;&nbsp;&nbsp;
 <a href="https://github.com/Rucha0901">
-<img src="https://skillicons.dev/icons?i=github" width="45" />
+<img src="https://skillicons.dev/icons?i=github" width="50" />
 </a>
 </td>
 </tr>
+</table>
+</div>
 </table>
 </div>
