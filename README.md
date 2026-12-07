@@ -94,11 +94,11 @@
 <div align="center">
 <table width="1000">
 <tr>
-<td width="500" height="280" align="center" valign="middle">
-<p><strong><big>🔗 Connect with Me</big></strong></p>
+<td width="500" height="100" align="center" valign="middle">
+<h2><strong><big>🔗 Connect with Me</big></strong></h2>
 </td>
 
-<td width="500" height="280" align="center" valign="middle">
+<td width="500" height="100" align="center" valign="middle">
 <a href="https://www.linkedin.com/in/rucha-salpure-b9aa48369/">
 <img src="https://skillicons.dev/icons?i=linkedin" width="50" />
 </a>
