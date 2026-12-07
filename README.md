@@ -14,8 +14,47 @@
 </table>
 </div>
 
-## 📌 About Me
-- in progress...............
+
+<!-- About Me -->
+<table width="100%">
+<tr>
+<td>
+
+<h2>🌸 About Me</h2>
+
+<ul>
+  <li>🎓 IT Undergraduate at IIITM Gwalior</li>
+  <li>🌱 Open Source Contributor to CNCF projects</li>
+  <li>⚙️ Exploring Go, Kubernetes & Backend Development</li>
+  <li>☁️ Interested in Cloud Native Technologies & Distributed Systems</li>
+  <li>🔐 Passionate about Cybersecurity & Infrastructure Engineering</li>
+  <li>💻 Building projects and learning by contributing to OSS</li>
+</ul>
+
+</td>
+</tr>
+</table>
+
+<br>
+
+<!-- Currently Exploring -->
+<table width="100%">
+<tr>
+<td>
+
+<h2>🚀 Currently Exploring</h2>
+
+<ul>
+  <li>Cloud Native Ecosystem & CNCF Projects</li>
+  <li>Kubernetes, Go & Distributed Systems</li>
+  <li>Backend Development & System Design</li>
+  <li>Cybersecurity & Cloud Infrastructure</li>
+  <li>Open Source Contributions & Developer Tooling</li>
+</ul>
+
+</td>
+</tr>
+</table>
 
 <h2 align="center">🛠️ Languages & Tools</h2>
 
