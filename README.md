@@ -22,14 +22,14 @@
 <table align="center" width="100%" cellpadding="12">
 <tr>
 <td>
-<h2>🌸 About Me</h2>
+<h2> About Me 🌸</h2>
 <ul>
 <li>🎓 IT Undergraduate at IIITM Gwalior</li>
-<li>🌱 Open Source Contributor to CNCF projects</li>
-<li>⚙️ Exploring Go, Kubernetes & Backend Development</li>
+<li>🌱 Open Source Contributor </li>
+<li>⚙️ Go, Kubernetes & Backend Development</li>
 <li>☁️ Interested in Cloud Native Technologies & Distributed Systems</li>
-<li>🔐 Passionate about Cybersecurity & Infrastructure Engineering</li>
-<li>💻 Building projects and contributing to Open Source</li>
+<li>🔐 Passionate about Agentic AI</li>
+<li>💻 Building real world projects</li>
 </ul>
 </td>
 </tr>
@@ -43,13 +43,13 @@
 <table align="center" width="100%" cellpadding="12">
 <tr>
 <td>
-<h2>🚀 Currently Exploring</h2>
+<h2> Currently Exploring 🚀</h2>
 <ul>
 <li>Cloud Native Ecosystem</li>
-<li>Kubernetes & Go</li>
+<li>Kubernetes,Docker & Go</li>
 <li>Backend Development & System Design</li>
-<li>Security & Infrastructure Engineering</li>
-<li>Open Source Contributions</li>
+<li>Agentic AI</li>
+
 </ul>
 </td>
 </tr>
