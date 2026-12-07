@@ -40,7 +40,7 @@
 
 <!-- CURRENTLY EXPLORING -->
 <div align="center">
-<table align="center" width="100%" cellpadding="12">
+<table align="center" width="100%" length="100%" cellpadding="12">
 <tr>
 <td>
 <h2> Currently Exploring 🚀</h2>
