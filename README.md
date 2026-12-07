@@ -94,24 +94,35 @@
   
 
 <div align="center">
-<table align="center" width="600">
+<table width="600">
 <tr>
 <td width="50%" align="center" valign="middle">
-<h1 align="center">🔗<br>Connect<br>with Me</h1>
+<h1>🔗<br>Connect<br>with Me</h1>
 </td>
 <td width="50%" align="center" valign="middle">
 <p>
-<a href="https://www.linkedin.com/in/rucha-salpure-b9aa48369/"><strong>LinkedIn</strong></a>
+<a href="https://www.linkedin.com/in/rucha-salpure-b9aa48369/">
+<img src="https://skillicons.dev/icons?i=linkedin" width="40" />
+</a>
 </p>
-<br>
 <p>
-<a href="https://leetcode.com/u/rucha_salpure/"><strong>LeetCode</strong></a>
+<a href="https://leetcode.com/u/rucha_salpure/">
+<img src="https://cdn.jsdelivr.net/gh/simple-icons/simple-icons/icons/leetcode.svg" width="40" />
+</a>
 </p>
-<br>
 <p>
-<a href="mailto:salpurerucha@gmail.com"><strong>Email</strong></a>
+<a href="mailto:salpurerucha@gmail.com">
+<img src="https://skillicons.dev/icons?i=gmail" width="40" />
+</a>
+</p>
+<p>
+<a href="https://github.com/Rucha0901">
+<img src="https://skillicons.dev/icons?i=github" width="40" />
+</a>
 </p>
 </td>
 </tr>
+</table>
+</div>
 </table>
 </div>
