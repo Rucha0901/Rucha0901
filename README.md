@@ -92,34 +92,28 @@
 
 
   
-
 <div align="center">
-<table width="600">
+<table width="850">
 <tr>
-<td width="50%" align="center" valign="middle">
-<h1>🔗<br>Connect<br>with Me</h1>
+<td width="40%" align="center" valign="middle">
+<h1>🔗 Connect with Me</h1>
 </td>
-<td width="50%" align="center" valign="middle">
-<p>
+<td width="60%" align="center" valign="middle">
 <a href="https://www.linkedin.com/in/rucha-salpure-b9aa48369/">
-<img src="https://skillicons.dev/icons?i=linkedin" width="40" />
+<img src="https://skillicons.dev/icons?i=linkedin" width="45" />
 </a>
-</p>
-<p>
+&nbsp;&nbsp;&nbsp;
 <a href="https://leetcode.com/u/rucha_salpure/">
-<img src="https://cdn.jsdelivr.net/gh/simple-icons/simple-icons/icons/leetcode.svg" width="40" />
+<img src="https://cdn.jsdelivr.net/gh/simple-icons/simple-icons/icons/leetcode.svg" width="45" />
 </a>
-</p>
-<p>
+&nbsp;&nbsp;&nbsp;
 <a href="mailto:salpurerucha@gmail.com">
-<img src="https://skillicons.dev/icons?i=gmail" width="40" />
+<img src="https://skillicons.dev/icons?i=gmail" width="45" />
 </a>
-</p>
-<p>
+&nbsp;&nbsp;&nbsp;
 <a href="https://github.com/Rucha0901">
-<img src="https://skillicons.dev/icons?i=github" width="40" />
+<img src="https://skillicons.dev/icons?i=github" width="45" />
 </a>
-</p>
 </td>
 </tr>
 </table>
