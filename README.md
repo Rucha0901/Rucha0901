@@ -51,16 +51,6 @@
 </div>
 
 
-<h2 align="center">🛠️ Languages & Tools</h2>
-
-<table align="center" width="100%">
-  <tr>
-    <td colspan="3" align="center">
-      <h2>🛠️ Languages & Tools</h2>
-      <hr>
-    </td>
-  </tr>
-
 
 <table align="center" width="100%">
   <tr>
