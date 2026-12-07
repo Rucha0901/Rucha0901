@@ -94,7 +94,7 @@
 <div align="center">
 <table width="1000">
 <tr>
-<td width="55%" align="center" valign="middle">
+<td width="150%" align="center" valign="middle">
 <p><strong><big>🔗 Connect with Me</big></strong></p>
 </td>
 
